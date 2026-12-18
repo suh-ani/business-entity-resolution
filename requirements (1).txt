@@ -1,0 +1,6 @@
+# Tested environment: Python 3.13.7
+polars==2.2.0
+duckdb==2.0.1
+lightgbm==4.7.0
+numpy==2.3.3
+indic-transliteration

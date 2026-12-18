@@ -1,0 +1,32 @@
+# Raw datasets and ground truth
+data/
+train/
+test/
+*.tsv
+
+# Large generated/intermediate data
+*.parquet
+*.duckdb
+*.db
+duckdb_temp/
+candidates/
+stage2/
+work/
+
+# Model checkpoints and local outputs (keep final_model.txt only if intentionally publishing it)
+*.tmp
+*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

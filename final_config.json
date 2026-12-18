@@ -1,0 +1,25 @@
+{
+  "features": [
+    "src_is_s3",
+    "score",
+    "rnk",
+    "score_rel",
+    "score_gap",
+    "n_cand",
+    "name_jw",
+    "name_sk_jw",
+    "name_jacc",
+    "name_len_ratio",
+    "addr_jw",
+    "addr_jacc",
+    "num_first_dl",
+    "num_overlap"
+  ],
+  "threshold": {
+    "s2": 0.4,
+    "s3": 0.45
+  },
+  "LIM": 100,
+  "K": 30,
+  "NCH": 100
+}
